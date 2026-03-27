@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Cricket Game</title>
+  <link rel="stylesheet" href="/Project/Bat Ball Wicket/Cricket.css">
+</head>
+<body>
+  <div>
+     <h1 id="Game">Bat Ball Stump Game</h1>
+     
+     <button class="button" onclick=
+     "console.log('You have chosen Bat');
+     let randomnumber = Math.random() * 3;
+     let computerchoice;
+     let resultMsg;
+     if (randomnumber > 0 && randomnumber <= 1){
+      computerchoice ='Bat';
+      console.log('computer choice is bat')
+     }
+     else if (randomnumber > 1 && randomnumber <= 2){
+      computerchoice ='Ball';
+      console.log('computer choice is ball')
+     }
+     else{
+      computerchoice ='Wicket';
+      console.log('computer choice is Wicket')
+     }
+     
+     if(computerchoice ==='Ball'){
+      resultMsg ='User has won';
+     } else if(computerchoice ==='Bat'){
+      resultMsg='Match Tied!';
+     } else if(computerchoice ==='Wicket'){
+      resultMsg='computer has won';
+     }
+     document.getElementById('result').innerHTML=`You Chosen Bat,Computer Chosen ${computerchoice},Result Is ${resultMsg}`;
+
+
+     ">Bat</button>
+     
+     
+     <button class="button" onclick=
+     "console.log('You have Chosen Ball');
+     let randomnumber = Math.random()*3;
+     let computerchoice;
+     let resultMsg;
+     
+     if(randomnumber > 0 && randomnumber <= 1){
+      computerchoice ='Bat'
+      console.log('computer choice is bat')
+     }
+     else if(randomnumber > 1 && randomnumber <=2){
+      computerchoice ='Ball'
+      console.log('computer choice is ball')
+     }
+     else{
+      computerchoice ='Wicket'
+      console.log('computer choice is wicket')
+     }
+     console.log(`computerchoice is ${computerchoice}`);
+     if(computerchoice ==='Ball'){
+      resultMsg ='Match Tied!';
+     } else if(computerchoice ==='Bat'){
+      resultMsg='User has won';
+     } else if(computerchoice ==='Wicket'){
+      resultMsg='computer has won';
+     }
+     document.getElementById('result').innerHTML=`You Chosen Ball,Computer Chosen ${computerchoice},Result Is ${resultMsg}`;
+
+     
+     ">Ball</button>
+     <button class="button" onclick=
+     "console.log('You have Chosen Wicket');
+     let randomnumber = Math.random()*3;
+     let computerchoice;
+     let resultMsg;
+     
+     if(randomnumber > 0 && randomnumber <= 1){
+      computerchoice ='Bat'
+      console.log('computer choice is bat')
+     }
+     else if(randomnumber > 1 && randomnumber <=2){
+      computerchoice ='Ball'
+      console.log('computer choice is ball')
+     }
+     else{
+      computerchoice ='Wicket'
+      console.log('computer choice is wicket')
+     }
+      if(computerchoice ==='Ball'){
+      resultMsg='computer has won';
+     } else if(computerchoice ==='Bat'){
+      resultMsg='User has won';
+     } else if(computerchoice ==='Wicket'){
+      resultMsg='match Tied!';
+     }
+     document.getElementById('result').innerHTML=`You Chosen Wicket,Computer Chosen ${computerchoice},Result Is ${resultMsg}`;
+
+     
+     ">Wicket</button>
+     <h3 id="result"></h3
+      >
+  </div>
+   
+</body>
+</html>
